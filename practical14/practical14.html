@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Velvet & Bean Cafe</title>
+  <style>
+    * { 
+      box-sizing: border-box;
+      margin: 0;
+    }
+    body { background: #2C2C2C; 
+      padding: 20px; 
+    }
+    header, .bottom { display: flex;
+      justify-content: space-between; 
+      align-items: center; 
+    }
+    header { background: #522546; 
+      padding: 15px 20px; border-radius: 12px; margin-bottom: 25px; 
+    }
+    h1, .price { color: #F7374F; }
+    .menu { display: flex; 
+      flex-flow: row wrap; 
+      justify-content: center; 
+      gap: 20px; 
+    }
+    .card {
+      flex: 1 1 220px; max-width: 260px; background: #522546;
+      padding: 15px; border-radius: 14px; border: 1px solid #88304E;
+      display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
+    }
+    .img-box {
+      height: 140px; background: #2C2C2C; border: 2px dashed #88304E; border-radius: 10px;
+      display: flex; justify-content: center; align-items: center; overflow: hidden;
+    }
+    .img-box img { width: 100%; height: 100%; object-fit: cover; }
+    button { background: #F7374F; 
+      color: #fff; 
+      padding: 6px 14px; 
+      border-radius: 15px; 
+      cursor: pointer; 
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>☕ Velvet & Bean</h1>
+    <span>Menu</span>
+  </header>
+  <div class="menu">
+    <div class="card">
+      <div class="img-box">
+        <img src="Vietnamese coffee.jpg" alt="Vietnamese Coffee" >
+      </div>
+      <h3>Vietnamese Coffee</h3>
+      <p>Dark roast drip coffee over sweet condensed milk and ice.</p>
+      <div class="bottom">
+        <strong class="price">₹220</strong>
+        <button>Order</button>
+      </div>
+    </div>
+    <div class="card">
+      <div class="img-box">
+        <img src="Tiramisu Latte.jpg" alt="Tiramisu Latte" >
+      </div>
+      <h3>Tiramisu Latte</h3>
+      <p>Rich espresso with mascarpone cream and cocoa powder.</p>
+      <div class="bottom">
+        <strong class="price">₹260</strong>
+        <button>Order</button>
+      </div>
+    </div>
+    <div class="card">
+      <div class="img-box">
+        <img src="Blueberry cheesecake.jpg" alt="Blueberry Cheesecake">
+      </div>
+      <h3>Blueberry Cheesecake</h3>
+      <p>Creamy baked cheesecake topped with sweet blueberry compote.</p>
+      <div class="bottom">
+        <strong class="price">₹290</strong>
+        <button>Order</button>
+      </div>
+    </div>
+    <div class="card">
+      <div class="img-box">
+        <img src="Biscoff cheesecake.jpeg" alt="Lotus Biscoff Cheesecake">
+      </div>
+      <h3>Lotus Biscoff Cheesecake</h3>
+      <p>Creamy cheesecake on a spiced crust with Biscoff spread.</p>
+      <div class="bottom">
+        <strong class="price">₹310</strong>
+        <button>Order</button>
+      </div>
+    </div>
+  </div>
+  <footer align="center" style="background-color: #521050; color: #ffffff; padding: 16px; border-top: 3px solid #ffffff; font-size: 14px;">
+    <p>&copy; 2026 Rishita Ranjan Sinha &mdash; B.E. CSE (1st Year), Chitkara University</p></footer>
+</body>
+</html>

@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Portal</title>
+    <style>
+        body {
+            margin: 0;
+            background: #f2f5f9;
+        }
+        header {
+            background: #234c7c;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+        nav { 
+            background: #183653;
+            padding: 12px; 
+            text-align: center; 
+        }
+        nav a { 
+            color: white; 
+            margin: 15px; 
+            text-decoration: none; 
+        }
+        section { 
+            background: white; 
+            margin: 20px; 
+            padding: 20px; 
+            border-radius: 8px; 
+        }
+        button { 
+            background: #234c7c; 
+            color: white; 
+            padding: 10px; 
+            border: none; 
+            cursor: pointer; }
+        input { 
+            padding: 8px; 
+            margin: 8px; 
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>College Student Portal</h1>
+    <p>Welcome to Your Academic Dashboard</p>
+</header>
+<nav>
+    <a href="#home">Home</a>
+    <a href="#courses">Courses</a>
+    <a href="#notices">Notices</a>
+    <a href="#register">Registration</a>
+</nav>
+<section id="home">
+    <h2>Dashboard</h2>
+    <p>Welcome, Student! Manage your academic activities here.</p>
+    <button onclick="alert('Welcome to Student Portal!')">Get Started</button>
+</section>
+<section id="courses">
+    <h2>My Courses</h2>
+    <p>1. Computer Programming</p>
+    <p>2. Web Technologies</p>
+    <p>3. Mathematics</p>
+</section>
+<section id="notices">
+    <h2>Latest Notices</h2>
+    <p>• Mid-term examinations will begin soon.</p>
+    <p>• Submit your assignments before the deadline.</p>
+</section>
+<section id="register">
+    <h2>Student Registration</h2>
+    <form onsubmit="event.preventDefault(); alert('Registration submitted successfully!');">
+        <input type="text" placeholder="Student Name" required><br>
+        <input type="email" placeholder="Email Address" required><br>
+        <input type="text" placeholder="Course Name" required><br>
+        <button type="submit">Submit</button>
+    </form>
+    <p>Fill in all details to register successfully.</p>
+</section>
+<footer style="background-color: #234c7c; color: white; text-align: center; padding: 10px;">
+    <p>&copy; 2026 Rishita Ranjan Sinha &mdash; B.E. CSE (1st Year), Chitkara University</p>
+</footer>
+</body>
+</html>

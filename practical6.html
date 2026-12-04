@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration Portal - Chitkara University</title>
+</head>
+
+<body>
+<header align="center" style="background-color: bisque;">
+    <br><h1>Student Online Registration Portal</h1>
+    <p><strong>Chitkara University Institute of Engineering and Technology</strong></p>
+    <p>B.E. Computer Science & Engineering - Session 2026-2027</p><br>
+</header>
+
+<main>
+<br>
+<form>
+    <fieldset>
+        <legend><strong>Personal Details</strong></legend>
+        <p><label for="full-name">Full Name:</label>
+            <input type="text" id="full-name" name="fullName" placeholder="Enter your full name"></p>
+
+        <p><label for="roll-no">Student Roll / Registration Number:</label>
+            <input type="text" id="roll-no" name="rollNo" placeholder="e.g., 261099XXXX"></p>
+
+        <p><label for="email">College Email:</label>
+            <input type="email" id="email" name="email" placeholder="student@chitkara.edu.in"></p>
+
+        <p><label for="password">Create Portal Password:</label>
+            <input type="password" id="password" name="password" placeholder="Enter a password"></p>
+
+        <p>Gender: 
+            <input type="radio" id="gender-female" name="gender" value="female">
+            <label for="gender-female">Female</label>
+
+            <input type="radio" id="gender-male" name="gender" value="male">
+            <label for="gender-male">Male</label>
+
+            <input type="radio" id="gender-other" name="gender" value="other">
+            <label for="gender-other">Other</label></p>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+        <legend><strong>Academic & Subject Preferences</strong></legend>
+
+        <p><label for="year-sem">Current Year:</label>
+            <select id="year-sem" name="yearSem">
+                <option value="">-- Select Year --</option>
+                <option value="1st-year">1st Year</option>
+                <option value="2nd-year">2nd Year</option>
+                <option value="3rd-year">3rd Year</option>
+                <option value="4th-year">4th Year</option>
+            </select></p>
+
+        <p><label for="branch">Specialisation:</label>
+            <select id="branch" name="branch">
+                <option value="">-- Select --</option>
+                <option value="cse-core">B.E. CSE (Core)</option>
+                <option value="ai-ml">AI & Machine Learning</option>
+                <option value="full-stack">Full Stack Development</option>
+                <option value="cyber-security">Cyber Security</option>
+                <option value="cloud-computing">Cloud Computing</option>
+                <option value="data-science">Data Science & Analytics</option>
+            </select></p>
+
+        <p>Subjects Enrolled This Semester:<br>
+
+            <input type="checkbox" id="sub-lac" name="subjects" value="25APS0101">
+            <label for="sub-lac">Linear Algebra and Calculus (25APS0101)</label><br>
+
+            <input type="checkbox" id="sub-iwt" name="subjects" value="26CSE0106">
+            <label for="sub-iwt">Introduction to Web Technologies (26CSE0106)</label><br>
+
+            <input type="checkbox" id="sub-spc" name="subjects" value="26CSE0105">
+            <label for="sub-spc">Structured Programming Concepts (26CSE0105)</label><br>
+
+            <input type="checkbox" id="sub-fcs" name="subjects" value="26CSE0107">
+            <label for="sub-fcs">Fundamentals of Computer Science (26CSE0107)</label></p>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+        <legend><strong>Address & Declaration</strong></legend>
+
+        <p><label for="address">Current Address:</label><br>
+            <textarea id="address" name="address" rows="4" cols="40" placeholder="Enter your residential address..."></textarea></p>
+
+        <p><input type="checkbox" id="declare" name="declare" value="agreed">
+            <label for="declare">I confirm that the details provided above are accurate and follow university guidelines.</label></p>
+    </fieldset>
+
+    <p align="center">
+        <button type="submit">Submit Registration</button>
+        <button type="reset">Reset Form</button></p>
+</form>
+
+</main>
+
+<footer align="center" style="background-color: bisque;">
+    <p>&copy; 2026 Rishita Ranjan Sinha - B.E. CSE (1st Year), Chitkara University</p>
+</footer>
+
+</body>
+</html>

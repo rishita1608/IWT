@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSS Pseudo Classes and Elements</title>
+</head>
+<link rel="stylesheet" href="exp16.css">
+<body>
+    <header>
+        <h1>CSS Pseudo-Classes & Pseudo-Elements</h1>
+        <p>Understanding special CSS selectors</p>
+    </header>
+    <div class="container">
+        <div class="box">
+            <h2>1. What are Pseudo-Classes?</h2>
+            <p>Pseudo-classes style elements based on their state or condition.</p>
+            <h3>Syntax</h3>
+            <code>selector:pseudo-class { property: value; }</code>
+            <h3>Common Pseudo-Classes</h3>
+            <ul>
+                <li>:hover - When the mouse moves over an element.</li>
+                <li>:active - When an element is being clicked.</li>
+                <li>:focus - When an input field is selected.</li>
+                <li>:first-child - Selects the first child element.</li>
+            </ul>
+            <h3>Live Example</h3>
+            <p>Move your mouse over this <a href="#">link</a>.</p>
+            <button>Click Me</button>
+        </div>
+        <div class="box">
+            <h2>2. What are Pseudo-Elements?</h2>
+            <p>Pseudo-elements style specific parts of an element or add content using CSS.</p>
+            <h3>Syntax</h3>
+            <code>selector::pseudo-element { property: value; }</code>
+            <h3>Common Pseudo-Elements</h3>
+            <ul>
+                <li>::before - Inserts content before an element.</li>
+                <li>::after - Inserts content after an element.</li>
+                <li>::first-letter - Styles the first letter.</li>
+                <li>::first-line - Styles the first line of text.</li>
+            </ul>
+            <h3>Live Examples</h3>
+            <p class="example">This text uses before and after.</p>
+            <p class="first">Pseudo-elements make webpages interesting.</p>
+        </div>
+    </div>
+    <footer>
+    <p>&copy; 2026 Rishita Ranjan Sinha &mdash; B.E. CSE (1st Year), Chitkara University</p></footer>
+</body>
+</html>

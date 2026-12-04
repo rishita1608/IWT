@@ -1,0 +1,53 @@
+body {
+    font-family: Arial;
+    background: #F5EBDD;
+    color: #4A3328;
+}
+header, footer {
+    background: #604536;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+.container {
+    width: 85%;
+    margin: 20px auto;
+}
+.box {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+h2, h3, a {
+    color: #604536;
+}
+code {
+    background: #EADBC8;
+    padding: 5px;
+}
+a:hover {
+    color: #8B5E3C;
+}
+button {
+    background: #604536;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+}
+button:hover {
+    background: #8B5E3C;
+}
+button:active {
+    background: #4A3328;
+}
+.example::before {
+    content: "Example: ";
+    font-weight: bold;
+}
+.example::after {
+    content: " ★";
+}
+.first::first-letter {
+    font-size: 30px;
+    font-weight: bold;
+}
