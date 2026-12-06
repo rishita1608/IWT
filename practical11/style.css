@@ -1,0 +1,24 @@
+/* Element Selector */
+footer {
+    background-color: #183653;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Class Selector */
+.info {
+    border: 2px solid lightblue;
+    border-radius: 10px;
+}
+
+/* Element Selector */
+h1 {
+    font-size: 30px;
+    letter-spacing: 1px;
+}
+
+/* Universal Selector */
+* {
+    box-sizing: border-box;
+}

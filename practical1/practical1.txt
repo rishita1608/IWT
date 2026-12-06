@@ -1,0 +1,95 @@
+Aim: Explain Client–Server Architecture and observe HTTP Requests and Responses using Browser Developer Tools
+
+Program: 
+
+To explain the concepts of Client-Server Architecture and systematically observe and document the HTTP Request-Response Lifecycle using Browser Developer Tools (DevTools).
+
+2. Client-Server Architecture
+Core Concepts
+The client-server architecture is a distributed computing structure that partitions workloads between service providers (servers) and service requesters (clients).
+ 
+•	Client (The Requester): Any application or device (typically a web browser like Chrome, Firefox, or Safari) that initiates an outgoing request for a resource, webpage, or service.
+•	Server (The Provider): A remote computer or software application (such as Apache, Nginx, or Node.js) that listens for incoming client requests, processes the business logic, retrieves data, and returns the requested resource.
+•	The Medium (HTTP/HTTPS): HyperText Transfer Protocol (Secure) acts as the common language (protocol) used by both parties to communicate over the internet.
+
+
+
+Benefits of Client-Server Architecture
+•	Centralized Management: All data, security access, and application updates are managed directly on the server, ensuring security and consistency across all clients.
+•	Scalability: Workloads can be scaled by upgrading server capabilities (vertical scaling) or distributing requests among multiple servers via load balancers (horizontal scaling).
+•	Separation of Concerns: The client focuses on rendering the user interface (UI/UX), while the server handles complex database operations and business logic.
+
+
+3. The HTTP Request-Response Lifecycle
+Every time you type a URL into your browser, a multi-step exchange occurs:
+1.	DNS Lookup (Domain Name -> IP Address)
+2.	TCP/IP Handshake (Establishing connection)
+3.	Client sends: HTTP REQUEST (Method, Headers, Optional Body)
+4.	Server processes request
+5.	Server sends: HTTP RESPONSE (Status Code, Headers, Body Content)
+6.	Client renders: HTML/CSS/JS or handles API payload
+
+Understanding HTTP Request Components
+When a client contacts a server, it sends a structured packet containing:
+1.	Request Line: Consisting of the HTTP Method (action to perform), the URL/Path, and the HTTP Version.
+o	GET: Retrieve data from the server (e.g., loading a webpage).
+o	POST: Send new data to the server (e.g., submitting a form).
+2.	Request Headers: Metadata containing client environment info (e.g., User-Agent, Accept formats, and Cookies for session tracking).
+3.	Request Body: The data payload sent to the server (primarily used in POST/PUT requests).
+
+Understanding HTTP Response Components
+The server processes the request and responds with:
+1.	Status Line: Consisting of the HTTP Status Code and its corresponding text message.
+o	200 OK: Request succeeded.
+o	301/302: Resource has been Redirected.
+o	401/403: Unauthorized or Forbidden access.
+o	404 Not Found: The resource does not exist on the server.
+o	500 Internal Server Error: Something went wrong on the server side.
+2.	Response Headers: Metadata describing the response properties (e.g., Content-Type like text/html or application/json, Content-Length, and caching policies).
+3.	Response Body: The actual requested data (such as an HTML document, CSS style sheet, JS script, image, or raw JSON data).
+
+Practical Procedure: Observing HTTP with DevTools
+Follow these steps to inspect actual HTTP traffic live in your browser:
+Step 1: Open Browser Developer Tools
+1.	Open your web browser (Google Chrome or Microsoft Edge recommended).
+2.	Navigate to a simple, highly visual site (e.g., https://example.com or your college portal).
+3.	Open DevTools using the keyboard shortcut:
+o	Windows/Linux: Ctrl + Shift + I (or F12) 
+o	macOS: Cmd + Option + I 
+Step 2: Navigate to the Network Tab
+1.	Click on the Network tab in the DevTools panel.
+2.	Ensure you have the following checkboxes configured for clean results:
+o	Check Disable Cache (prevents the browser from serving stored files locally so you see fresh, live network traffic).
+o	Click the 🚫 (Clear) button to wipe out any prior loading logs.
+Step 3: Capture the Network Log
+1.	Press F5 or click Reload in the browser to refresh the page.
+2.	You will instantly see a cascade of files populating the Network log. Each row represents a distinct HTTP request-response cycle.
+Step 4: Examine a Specific Request (E.g., Document/JSON)
+1.	In the Network log, look at the Name column. Locate the main document (typically named after the website, like example.com or your target URL).
+2.	Click on that specific request to open its Details Panel on the right.
+Network Log
+├── example.com    Click this row!
+├── styles.css
+└── script.js
+Step 5: Document the HTTP Details
+Within the Details panel, explore and document the following tabs:
+7.	The “Headers” Tab
+This tab gives you an overview of the communication parameters. Check the following sections:
+•	General: Contains the basic identity of the request:
+o	Request URL: The exact web address called.
+o	Request Method: The HTTP action (typically GET or POST).
+o	Status Code: Check for 200 OK (indicated by a green circle).
+o	Remote Address: The actual IP address and port of the server you connected to.
+•	Response Headers: Look for Content-Type (which tells the browser how to parse the file, e.g., text/html; charset=UTF-8).
+•	Request Headers: Look for User-Agent (showing your browser type) and Accept (showing accepted data formats).
+B. The “Payload” (or “Query String”) Tab
+•	If your request included parameters (like a search query or form data), you can inspect them here in structured, readable key-value pairs.
+C. The “Response” (or “Preview”) Tab
+•	Response: Shows the raw content returned by the server (the pure HTML code of the page, the raw CSS, or raw API JSON payload).
+•	Preview: Renders a visual or tree-like format of the raw code, which is highly useful when examining JSON data payloads.
+8.	Observation Table (Template for your Lab Report)
+When documenting your experiment results, capture the details of two distinct requests (e.g., the primary HTML page and an image/CSS file) in this structured table format:
+ 
+
+9.	Conclusion
+By utilizing Browser Developer Tools, we successfully transformed HTTP from an abstract concept into an observable, real-time mechanism. We observed how our browser acted as a client by executing an HTTP GET request, and how the remote web server answered by issuing a successful 200 OK status alongside the requested HTML page payload to complete the Client-Server interaction.
